@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Ferncastle T12</title><body><style>.fc{font:16px/1.45 Arial,sans-serif;color:#182e3a;background:#fff;
+    padding:28px 32px;max-width:1120px;box-sizing:border-box;margin:0 auto 18px;border:1px solid #c4d4d4}
+    .fc small{font-weight:bold;color:#116655;letter-spacing:1.6px}.fc h2{font-size:29px;line-height:1.2;margin:7px 0;color:#163845}
+    .fc h3{font-size:19px;color:#116655;margin:20px 0 7px}.fc .meta{color:#4c6671;font-size:14px;margin-bottom:12px}
+    .fc table{border-collapse:collapse;font:14px/1.45 Arial,sans-serif;width:100%;margin:10px 0 17px}
+    .fc td,.fc th{padding:8px;text-align:left;border-bottom:1px solid #cfe1e2;color:#142f37}
+    .fc th{background:#e4f3ee;font-weight:bold}.fc pre{white-space:pre-wrap;color:#142f37;background:#f3f7f8;padding:12px;font:15px/1.43 Arial,sans-serif}
+    .fc p{margin:8px 0}.fc article{padding:4px 0 12px;border-bottom:1px solid #bed2d2}</style><section class="fc"><small>FERNCASTLE HOME &nbsp; / &nbsp; T12 &nbsp; / &nbsp; LIVE</small><h2>Order rows and refund</h2><div class="meta">Supabase PostgreSQL · text-embedding-3-small · gpt-5.4-mini</div><p>C-111 · 2027-02-15</p><p>I want to return everything from my last order. How much will I get back?</p><h3>Read-only query results</h3><table><tr><th>customer id</th><th>club member</th><th>order id</th><th>order date</th><th>status</th><th>delivery method</th><th>delivered date</th></tr><tr><td>C-111</td><td>False</td><td>FC-24236</td><td>2027-01-30</td><td>delivered</td><td>white_glove</td><td>2027-02-05</td></tr></table><table><tr><th>order id</th><th>line no</th><th>sku</th><th>name</th><th>quantity</th><th>unit price</th><th>clearance</th></tr><tr><td>FC-24236</td><td>1</td><td>FH-TAB-401</td><td>Ridge coffee table, walnut</td><td>1</td><td>449.00</td><td>False</td></tr><tr><td>FC-24236</td><td>2</td><td>FH-LGT-805</td><td>Dune table lamp</td><td>2</td><td>89.00</td><td>False</td></tr><tr><td>FC-24236</td><td>3</td><td>FH-DEC-905</td><td>Moss jute rug, 120 x 180</td><td>1</td><td>119.00</td><td>True</td></tr></table><table><tr><th>line no</th><th>category</th><th>made to order</th><th>current price</th><th>assembly fee</th><th>delivery fee</th><th>payment method</th><th>has note</th><th>delivery slot</th></tr><tr><td>1</td><td>tables</td><td>False</td><td>449.00</td><td>0.00</td><td>149.00</td><td>card</td><td>False</td><td>2027-02-05</td></tr><tr><td>2</td><td>lighting</td><td>False</td><td>89.00</td><td>0.00</td><td>149.00</td><td>card</td><td>False</td><td>2027-02-05</td></tr><tr><td>3</td><td>decor</td><td>False</td><td>199.00</td><td>0.00</td><td>149.00</td><td>card</td><td>False</td><td>2027-02-05</td></tr></table><p>Order fields repeat across joined rows. The first table shows each distinct header once.</p><h3>Answer returned</h3><pre>For order FC-24236, the estimated refund for returning everything eligible is $480.65.
+
+Here’s the breakdown:
+- Ridge coffee table, walnut ×1: paid $449.00, eligible for return if you request it by Sunday, March 7, 2027. Restocking fee is 15% = $67.35. (Section 5.1, Section 1.3)
+- Dune table lamp ×2: paid $178.00 total, eligible for return if you request it by Sunday, March 7, 2027. No restocking fee. (Section 5.1, Section 1.3)
+- Moss jute rug, 120 x 180 ×1: no change-of-mind return, because it is a clearance item and final sale. No refund for this item. (Section 5.2)
+
+Fees and deductions:
+- One white-glove pickup fee: $79.00. This applies once for the pickup, however many items are collected. (Section 5.4)
+- The original delivery fee of $149.00 is not refunded. (Section 5.4)
+- Any assembly fees are not refunded, but your order shows $0.00 in assembly fees. (Section 5.4)
+
+Estimated total refund calculation:
+$449.00 + $178.00 - $67.35 - $79.00 = $480.65
+
+This is an estimate only and assumes the return conditions are met, including that the items are complete and in the condition they were delivered. (Section 5.3) If you want to proceed, customer care can help within the return window. (Section 11)</pre></section><section class="fc"><small>FERNCASTLE HOME &nbsp; / &nbsp; T12 &nbsp; / &nbsp; LIVE</small><h2>Policy evidence 1–3 of 9</h2><div class="meta">Supabase PostgreSQL · text-embedding-3-small · gpt-5.4-mini</div><article><h3>Section 1.2 · Definitions</h3><div class="meta">PDF pp. 1, 2 · fixed context</div><pre>These terms have the same meaning everywhere in this policy.
+Delivery date
+The date on which the item was delivered to you, as shown in your delivery confirmation. If an order
+arrives in more than one delivery, each item has its own delivery date.
+Order date
+The date on which you placed the order.
+In-stock item
+An item we keep in our warehouse and ship as it is.
+Made-to-order item
+An item we build for you after you order it, such as a custom sectional or a made-to-order table. Its
+product page says &quot;Made to order&quot;.
+Clearance item
+An item sold at a clearance price. Clearance items are marked &quot;Final sale&quot; at checkout.
+Final sale
+An item that cannot be returned. Final sale items are still covered by our warranty (Section 7).
+White-glove delivery
+Delivery by our own two-person team, into the room of your choice, with packaging removed. Used for all
+furniture and mattresses.
+Parcel delivery
+Delivery by a courier to your door. Used for orders that contain only lighting, rugs and décor.
+Restocking fee
+A fee we deduct from a refund for returned furniture, to cover inspection, cleaning and repacking.
+Ferncastle Club member
+A customer with an active Ferncastle Club membership (Section 9).</pre></article><article><h3>Section 1.3 · How we count days</h3><div class="meta">PDF pp. 2 · fixed context</div><pre>When this policy gives you a number of days &quot;from&quot; a date, day 1 is the day after that date, and the period
+ends at 23:59 on the last day. For example, if an item was delivered on March 1, a 30-day period ends at
+23:59 on March 31. All periods are counted in calendar days, including weekends and holidays, unless this
+policy says &quot;business days&quot;. Business days are Monday to Friday.</pre></article><article><h3>Section 5.1 · Return windows</h3><div class="meta">PDF pp. 4 · I want to return everything from my last order. How much will I get back? (0.3370) · Return windows (0.8110)</div><pre>If you change your mind, you can return most items. The return window starts on the delivery date of the item
+(see 1.3):
+Category Return window from the delivery date Restocking fee
+Sofas and armchairs 30 days 15% of the item price
+Beds 30 days 15% of the item price
+Tables 30 days 15% of the item price
+Chairs 30 days 15% of the item price
+Storage 30 days 15% of the item price
+Outdoor furniture 14 days 15% of the item price
+Mattresses 100-night trial (see 5.5) None
+Lighting 30 days None
+Rugs and décor 30 days None
+To return an item, contact us before the end of its return window. We then book a pickup date with you; the
+pickup itself may take place after the window ends.</pre></article></section><section class="fc"><small>FERNCASTLE HOME &nbsp; / &nbsp; T12 &nbsp; / &nbsp; LIVE</small><h2>Policy evidence 4–6 of 9</h2><div class="meta">Supabase PostgreSQL · text-embedding-3-small · gpt-5.4-mini</div><article><h3>Section 5.2 · Final sale items</h3><div class="meta">PDF pp. 4 · Final sale items (0.8791)</div><pre>Made-to-order items and clearance items are final sale. They cannot be returned or exchanged for a change
+of mind, whatever their delivery date. They are still covered by our warranty (Section 7), and damage on
+delivery is handled as described in Section 6.</pre></article><article><h3>Section 5.3 · Condition of returned items</h3><div class="meta">PDF pp. 4 · Condition of returned items (0.9001)</div><pre>Returned items must be complete and in the condition in which they were delivered. Furniture you
+assembled can be returned; our team will take it apart. Items that were damaged after delivery, or that were
+cleaned with unsuitable products (see Section 10), cannot be returned. Mattresses are returned as described
+in 5.5.</pre></article><article><h3>Section 5.4 · Fees and refunds</h3><div class="meta">PDF pp. 4 · I want to return everything from my last order. How much will I get back? (0.3769) · Fees and refunds (0.8392)</div><pre>If a return includes any item that came by white-glove delivery, we charge a pickup fee of $79, once for each
+pickup, however many items we collect. Lighting, rugs and décor from a parcel order are returned by courier:
+we email you a free return label.
+The original delivery fee and any assembly fees are not refunded. For furniture, we also deduct the
+restocking fee shown in 5.1, unless you are a Ferncastle Club member. We refund the rest to your original
+payment method within 10 business days after we receive the item. If you paid in installments, the remaining
+installments are cancelled and the installments already paid are refunded.</pre></article></section><section class="fc"><small>FERNCASTLE HOME &nbsp; / &nbsp; T12 &nbsp; / &nbsp; LIVE</small><h2>Policy evidence 7–9 of 9</h2><div class="meta">Supabase PostgreSQL · text-embedding-3-small · gpt-5.4-mini</div><article><h3>Section 8.1 · In-stock items</h3><div class="meta">PDF pp. 6 · I want to return everything from my last order. How much will I get back? (0.3338)</div><pre>You can cancel in-stock items free of charge until the order is dispatched. Once an order is dispatched it
+cannot be cancelled. You can refuse the delivery, which we treat as a return under Section 5, or return the
+items after delivery.</pre></article><article><h3>Section 9 · Ferncastle Club</h3><div class="meta">PDF pp. 6 · Ferncastle Club (0.8691)</div><pre>Ferncastle Club is our membership program. It costs $49 a year and renews every year from the date you
+join. Members get:
+no restocking fees on returns (Section 5.1);
+free rescheduling of deliveries at any time (Section 3.3);
+early access to our seasonal sales.
+The membership must be active on the day you ask for a return or a reschedule. Membership does not
+change return windows, final sale rules or the pickup fee.</pre></article><article><h3>Section 11 · Contact us</h3><div class="meta">PDF pp. 7 · fixed context</div><pre>Customer care is open Monday to Friday, 8:00 to 18:00, and Saturday 9:00 to 14:00.
+Chat: on ferncastle.example, from your account page.
+Email: care@ferncastle.example
+Phone: 555-0142
+For questions that this policy does not answer, please contact customer care.</pre></article></section></body></html>
